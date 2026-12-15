@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fa-ir" dir="rtl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title> دندانپزشکی </title>
+        <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+        <link rel="stylesheet" href="DTstyle.css">
+        <script src="DntJs.js" defer></script>
+    </head>
+    <body>
+        <h1>
+           دندانپزشکی
+        </h1>
+        <label for="insurance"> شرکت بیمه: </label>
+        <select id="insurance" name="insurance">
+            <option value="">لطفاً نام شرکت بیمه را انتخاب کنید</option>
+            <option value="insurance"> آسیا </option>
+            <option value="kosar"> کوثر </option>
+        </select>
+
+        <label for="darman"> نوع درمان </label>
+        <select id="darman" name="darman" disabled>
+            <option value="">درمان مورد نظر را انتخاب کنید</option>
+        </select>
+        <label id="resultLabel"></label>
+        <button id="addBtn" type="button" disabled> افزودن لیست </button>
+        <ul id="selectedList"></ul>
+        <label id="totalLabel"></label>
+    </body>
+</html>
