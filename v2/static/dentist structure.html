@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fa-ir" dir="rtl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title> دندانپزشکی </title>
+        <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+        <link rel="stylesheet" href="static/DTstyle.css">
+    </head>
+    <body>
+        <h1>
+            کلینیک دندانپزشکی
+        </h1>
+        <label for="insurance"> شرکت بیمه: </label>
+        <select id="insurance" name="insurance">
+            <option value="">لطفاً نام شرکت بیمه را انتخاب کنید</option>
+            <option value="insurance"> سایر بیمه ها </option>
+            <option value="kosar"> کوثر </option>
+        </select>
+        <label for="darman"> نوع درمان </label>
+        <select id="darman" name="darman" disabled>
+            <option value="">
+                درمان مورد نظر را انتخاب کنید
+            </option>
+        </select>
+        <button id="addBtn"> افزودن درمان </button>
+        <ul id="cartList"></ul>
+        <p id="totalLabel" style="font-weight: bold;"></p>
+        <label for="percent"> درصد فرانشیز</label>
+        <input id="percent" type="number" min="0" max="100" value="0">
+        <button id="calcbutton"> محاسبه فرانشیز </button>
+        <label id="resultLabel"></label>
+        <script src="static/DntJs.js"></script>
+    </body>
+</html>
