@@ -7,6 +7,11 @@ A franchise (patient share) calculator for a dental clinic, built with Python (F
 - Remove items and see the total price
 - Calculate the patient share on the server
 
+## عملکرد
+- شرکت بیمه موردنظر را انتخاب کنید
+- مجموع انواع خدمت را انتخاب و حذف کنید
+- محاسبه فرانشیز را اعمال کنید
+
 ## Run
     py -m pip install -r requirements.txt
     py Calculate.py
